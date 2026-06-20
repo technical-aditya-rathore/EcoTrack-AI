@@ -86,10 +86,15 @@ Encourages users to complete eco-friendly activities:
 EcoTrack-AI/
 
 │
+
 ├── index.html
+
 ├── style.css
+
 ├── script.js
+
 ├── README.md
+
 └── LICENSE
 
 
