@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoTrack AI | Carbon Footprint Awareness Platform</title>
+
+    <meta name="description"
+        content="EcoTrack AI helps you calculate, track and reduce your carbon footprint with personalized sustainability insights.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<header>
+    <nav>
+        <h1>🌱 EcoTrack AI</h1>
+
+        <button onclick="scrollToCalculator()">
+            Calculate Footprint
+        </button>
+    </nav>
+</header>
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>
+Track Today.
+<br>
+Protect Tomorrow.
+</h2>
+
+<p>
+Understand your carbon footprint and take simple actions
+towards a greener planet with AI-powered insights.
+</p>
+
+<button onclick="scrollToCalculator()">
+Start Your Green Journey 🌍
+</button>
+
+</div>
+
+
+<div class="earth">
+🌎
+</div>
+
+</section>
+
+
+
+<!-- Features -->
+
+<section class="features">
+
+<h2>Why EcoTrack AI?</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>🌍 Carbon Calculator</h3>
+
+<p>
+Calculate your environmental impact
+based on daily lifestyle choices.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🤖 AI Recommendations</h3>
+
+<p>
+Get personalized suggestions to reduce emissions.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>📊 Smart Dashboard</h3>
+
+<p>
+Track your progress and improve your eco score.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🏆 Green Challenges</h3>
+
+<p>
+Complete challenges and build sustainable habits.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- Calculator -->
+
+<section id="calculator" class="calculator">
+
+
+<h2>Calculate Your Carbon Footprint</h2>
+
+
+<label>
+Daily Travel (km)
+</label>
+
+<input id="travel" type="number" placeholder="Example: 15">
+
+
+<label>
+Electricity Usage (units/month)
+</label>
+
+<input id="electricity" type="number" placeholder="Example: 100">
+
+
+
+<label>
+Food Habit
+</label>
+
+
+<select id="food">
+
+<option value="1">
+Vegetarian
+</option>
+
+<option value="2">
+Mixed Diet
+</option>
+
+<option value="3">
+High Meat Consumption
+</option>
+
+</select>
+
+
+
+<button onclick="calculateCarbon()">
+Analyze My Footprint
+</button>
+
+
+<div id="result"></div>
+
+
+</section>
+
+
+
+
+
+<!-- Dashboard -->
+
+<section class="dashboard">
+
+<h2>Your Eco Dashboard</h2>
+
+
+<div class="stats">
+
+
+<div>
+<h3>🌱 Eco Score</h3>
+<p>85/100</p>
+</div>
+
+
+<div>
+<h3>🚗 Transport</h3>
+<p>1.2 tons CO₂</p>
+</div>
+
+
+<div>
+<h3>⚡ Energy</h3>
+<p>1.5 tons CO₂</p>
+</div>
+
+
+<div>
+<h3>♻ Lifestyle</h3>
+<p>1.1 tons CO₂</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- AI Assistant -->
+
+
+<section class="assistant">
+
+<h2>
+🤖 Eco AI Assistant
+</h2>
+
+
+<p>
+Based on your lifestyle, here are recommendations:
+</p>
+
+
+<ul>
+
+<li>🚲 Use bicycle or public transport twice a week</li>
+
+<li>💡 Switch to energy-efficient appliances</li>
+
+<li>♻ Reduce plastic consumption</li>
+
+<li>🌳 Plant more trees</li>
+
+</ul>
+
+
+</section>
+
+
+
+
+<!-- Footer -->
+
+<footer>
+
+<h3>
+EcoTrack AI
+</h3>
+
+<p>
+Small actions. Big impact. 🌱
+</p>
+
+
+<p>
+© 2026 Aditya Kumar Jha
+</p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
